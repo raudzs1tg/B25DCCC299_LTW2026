@@ -8,6 +8,7 @@ const QuestionCard = ({
   totalQuestions,
   selectedIndex,
   status,
+  hiddenOptions,
   onSelect,
 }) => {
   const getButtonState = (index) => {
@@ -32,16 +33,20 @@ const QuestionCard = ({
       </div>
       <h3 className="question-text">{question.question}</h3>
       <div className="answers-grid">
-        {question.options.map((option, index) => (
-          <AnswerButton
-            key={`${question.id}-${index}`}
-            letter={LETTERS[index]}
-            text={option}
-            state={getButtonState(index)}
-            disabled={status !== 'answering'}
-            onClick={() => onSelect(index)}
-          />
-        ))}
+        {question.options.map((option, index) => {
+          const isHidden = hiddenOptions.includes(index);
+          return (
+            <AnswerButton
+              key={`${question.id}-${index}`}
+              letter={LETTERS[index]}
+              text={option}
+              state={getButtonState(index)}
+              hidden={isHidden}
+              disabled={status !== 'answering' || isHidden}
+              onClick={() => onSelect(index)}
+            />
+          );
+        })}
       </div>
     </div>
   );

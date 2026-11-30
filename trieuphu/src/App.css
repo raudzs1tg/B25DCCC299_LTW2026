@@ -375,3 +375,128 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* Bài 3: Lifelines, AudienceChart, History, Record */
+.record-banner {
+  display: inline-block;
+  margin: 8px 0 4px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background-color: #fef3c7;
+  color: #92400e;
+  font-weight: 700;
+  border: 1px solid #f59e0b;
+}
+
+.lifelines {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.lifeline-btn {
+  padding: 8px 14px;
+  font-size: 14px;
+}
+
+.btn-warning {
+  background-color: #d97706;
+}
+
+.btn-warning:hover:not(:disabled) {
+  background-color: #b45309;
+}
+
+.btn-danger {
+  background-color: #dc2626;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background-color: #b91c1c;
+}
+
+.answer-btn.answer-hidden {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.audience-chart {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+}
+
+.audience-chart h4 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.audience-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.audience-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.audience-label {
+  width: 64px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.audience-track {
+  flex: 1;
+  background-color: #e2e8f0;
+  border-radius: 6px;
+  height: 18px;
+  overflow: hidden;
+}
+
+.audience-bar {
+  height: 100%;
+  background-color: #2563eb;
+  border-radius: 6px;
+  transition: width 0.3s ease;
+}
+
+.shortcut-hint {
+  margin-top: 16px;
+  margin-bottom: 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.history-header h2 {
+  margin: 0;
+}
+
+.history-stats {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  line-height: 1.7;
+  font-weight: 600;
+}
+
+.history-stats p {
+  margin: 2px 0;
+}

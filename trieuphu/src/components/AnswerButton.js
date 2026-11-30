@@ -1,6 +1,17 @@
 import React from 'react';
 
-const AnswerButton = ({ letter, text, state, disabled, onClick }) => {
+const AnswerButton = ({ letter, text, state, hidden, disabled, onClick }) => {
+  if (hidden) {
+    return (
+      <button
+        type="button"
+        className="answer-btn answer-hidden"
+        disabled
+        aria-hidden="true"
+      />
+    );
+  }
+
   const className = `answer-btn ${state ? `answer-${state}` : ''}`.trim();
 
   return (
